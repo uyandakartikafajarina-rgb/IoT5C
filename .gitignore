@@ -1,2 +1,27 @@
-target
-node_modules
+﻿# Rust build files
+target/
+backend/target/
+
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Local build files
+.dist/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+password.txt
+*.pem
+*.key
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
