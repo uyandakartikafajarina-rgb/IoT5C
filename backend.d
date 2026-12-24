@@ -1,0 +1,1 @@
+D:\Projects\enose-dashboard\enose-dashboard\backend\target\debug\backend.exe: D:\Projects\enose-dashboard\enose-dashboard\backend\data.csv D:\Projects\enose-dashboard\enose-dashboard\backend\src\main.rs D:\Projects\enose-dashboard\enose-dashboard\backend\src\ota.rs D:\Projects\enose-dashboard\enose-dashboard\backend\src\telemetri.rs
